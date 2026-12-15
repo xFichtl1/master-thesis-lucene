@@ -8,21 +8,21 @@ dependencies = []
 [dependency-groups]
 dev = [
   # git hooks and repository checks
-  "prek==0.5.2",
+  "prek==0.6.1",
   # validates github actions
-  "zizmor==1.30.0",
+  "zizmor==1.33.1",
   # validates github actions
   "actionlint-py==1.7.12.24",
   # validates bash
   "shellcheck-py==0.11.0.1",
   # validates markdown
-  "rumdl==0.2.62",
+  "rumdl==0.4.0",
   # validates python
-  "ruff==0.16.5",
+  "ruff==0.17.6",
   # validates various
-  "ast-grep-cli==0.45.3",
+  "ast-grep-cli==0.51.3",
   # checks spelling
-  "typos==1.50.1",
+  "typos==1.53.0",
 ]
 
 [tool.uv]
